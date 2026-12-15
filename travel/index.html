@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>GroundTravel — 전 세계 대중교통 · 항공 · 숙소 · 길찾기</title>
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="groundtravel_webapp" />
+  <meta name="theme-color" content="#FFFFFF" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/icon-180.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="./icons/icon-192.png" />
+  <script>
+    (function () {
+      var ua = navigator.userAgent || '';
+      var isAndroid = /Android/i.test(ua);
+      var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches;
+      var isRealChrome = /Chrome\/\d+/i.test(ua) && !/SamsungBrowser|KAKAOTALK|NAVER|Line|FBAN|FBAV|Instagram|EdgA|Whale|OPR|wv\)/i.test(ua);
+      if (isAndroid && !isRealChrome && !isStandalone && !sessionStorage.getItem('gt_chrome_tried')) {
+        sessionStorage.setItem('gt_chrome_tried', '1');
+        var target = window.location.href;
+        var hostPath = target.replace(/^https?:\/\//i, '');
+        window.location.href = 'intent://' + hostPath + '#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(target) + ';end';
+      }
+      window.__gtInstallPrompt = null;
+      window.addEventListener('beforeinstallprompt', function (e) {
+        e.preventDefault();
+        window.__gtInstallPrompt = e;
+        window.dispatchEvent(new CustomEvent('gt-bip-ready'));
+      });
+    })();
+  </script>
+  <script type="module" crossorigin src="./assets/groundtravel-app-Cegr0jDh.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/groundtravel-BT_9BrZg.css">
+</head>
+<body>
+  <div id="root"></div>
+</body>
+</html>

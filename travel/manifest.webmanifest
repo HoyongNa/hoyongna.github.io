@@ -1,0 +1,26 @@
+{
+  "id": "/travel/",
+  "name": "groundtravel_webapp",
+  "short_name": "groundtravel_webapp",
+  "description": "전 세계 한글 대중교통 · 항공 공항 비교 · 주변 숙소 · 다중수단 길찾기",
+  "start_url": "/travel/",
+  "scope": "/travel/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#FFFFFF",
+  "theme_color": "#FFFFFF",
+  "lang": "ko",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://hoyongna.github.io/travel/manifest.webmanifest"
+    }
+  ],
+  "icons": [
+    { "src": "/travel/icons/icon-180.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "/travel/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/travel/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/travel/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
