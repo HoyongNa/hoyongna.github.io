@@ -1,5 +1,5 @@
-const CACHE_SHELL = 'groundbible-react-mbd-v5.0.3';
-const CACHE_DATA = 'groundbible-bible-data-v5.0.3';
+const CACHE_SHELL = 'groundbible-svelte5-acados-v6.0.0';
+const CACHE_DATA = 'groundbible-bible-data-v6.0.0';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
