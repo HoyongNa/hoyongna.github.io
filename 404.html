@@ -7,6 +7,10 @@
   <script>
     (function () {
       var p = (location.pathname || '').toLowerCase();
+      if (p.indexOf('/clock') === 0 || p.indexOf('/groundclock') === 0) {
+        window.location.replace('https://hoyongna.github.io/clock/');
+        return;
+      }
       if (p.indexOf('/playenglish') === 0 || p.indexOf('/verbflow') === 0) {
         window.location.replace('https://hoyongna.github.io/playenglish/');
         return;
