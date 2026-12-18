@@ -1,5 +1,5 @@
-const CACHE_SHELL = 'groundtravel-react-mbd-v7.0.0';
-const CACHE_DATA = 'groundtravel-data-v7.0.0';
+const CACHE_SHELL = 'groundtravel-svelte5-acados-v8.0.0';
+const CACHE_DATA = 'groundtravel-data-v8.0.0';
 
 self.addEventListener('install', () => {
   self.skipWaiting();
