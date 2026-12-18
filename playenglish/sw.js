@@ -1,5 +1,5 @@
-// PlayEnglish Official Isolated PWA Service Worker (v2.1.0 — Scope /playenglish/)
-const CACHE_NAME = 'playenglish-pwa-v2.1.0';
+// PlayEnglish Official Isolated PWA Service Worker (v2.2.0 — Scope /playenglish/)
+const CACHE_NAME = 'playenglish-pwa-v2.2.0';
 const CORE_URLS = [
   './',
   './index.html',
