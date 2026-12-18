@@ -3,31 +3,23 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>groundbible_webapp</title>
+  <title>Redirecting...</title>
   <script>
     (function () {
-      var target = 'https://hoyongna.github.io/bible/';
-      var ua = navigator.userAgent || '';
-      var isAndroid = /Android/i.test(ua);
-      var isStandalone = window.matchMedia('(display-mode: standalone)').matches || window.matchMedia('(display-mode: fullscreen)').matches;
-      var isRealChrome = /Chrome\/\d+/i.test(ua) && !/SamsungBrowser|KAKAOTALK|NAVER|Line|FBAN|FBAV|Instagram|EdgA|Whale|OPR|wv\)/i.test(ua);
-      if (isAndroid && !isRealChrome && !isStandalone && !sessionStorage.getItem('gb_chrome_tried')) {
-        sessionStorage.setItem('gb_chrome_tried', '1');
-        var intentUrl = 'intent://hoyongna.github.io/bible/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=' + encodeURIComponent(target) + ';end';
-        window.location.href = intentUrl;
-        setTimeout(function () { window.location.replace(target); }, 900);
+      var p = (location.pathname || '').toLowerCase();
+      if (p.indexOf('/playenglish') === 0 || p.indexOf('/verbflow') === 0) {
+        window.location.replace('https://hoyongna.github.io/playenglish/');
         return;
       }
-      window.location.replace(target);
+      if (p.indexOf('/travel') === 0) {
+        window.location.replace('https://hoyongna.github.io/travel/');
+        return;
+      }
+      window.location.replace('https://hoyongna.github.io/bible/');
     })();
   </script>
 </head>
 <body style="font-family:-apple-system,sans-serif;text-align:center;padding:48px 20px;background:#FAF7F0;color:#1C1917;">
-  <h2 style="margin:0 0 12px;">groundbible_webapp</h2>
-  <p style="color:#78716C;font-size:14px;margin:0 0 20px;">Chrome으로 바로 연결하고 있습니다...</p>
-  <a href="intent://hoyongna.github.io/bible/#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url=https%3A%2F%2Fhoyongna.github.io%2Fbible%2F;end"
-     style="display:inline-block;background:#0284C7;color:#fff;text-decoration:none;padding:12px 22px;border-radius:10px;font-weight:800;font-size:14px;">
-    Chrome으로 열기
-  </a>
+  <p style="color:#78716C;font-size:14px;">페이지로 이동하고 있습니다...</p>
 </body>
 </html>

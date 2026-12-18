@@ -1,5 +1,5 @@
-// PlayEnglish Official PWA Service Worker (v1.8.0 — Offline-First + Instant Asset Cache)
-const CACHE_NAME = 'playenglish-pwa-v1.8.0';
+// PlayEnglish Official Isolated PWA Service Worker (v2.0.0 — Scope /playenglish/)
+const CACHE_NAME = 'playenglish-pwa-v2.0.0';
 const CORE_URLS = [
   './',
   './index.html',
@@ -19,7 +19,11 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
-      Promise.all(keys.filter((k) => k !== CACHE_NAME).map((k) => caches.delete(k)))
+      Promise.all(
+        keys
+          .filter((k) => (k.startsWith('playenglish-') || k.startsWith('verbflow-')) && k !== CACHE_NAME)
+          .map((k) => caches.delete(k))
+      )
     )
   );
   self.clients.claim();

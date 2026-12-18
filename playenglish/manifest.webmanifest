@@ -1,34 +1,41 @@
 {
-  "id": "./",
-  "name": "PlayEnglish — 동사 중심 영어 흐름 트레이너",
+  "id": "/playenglish/",
+  "name": "PlayEnglish",
   "short_name": "PlayEnglish",
-  "description": "오직 동사와 구동사 스파인만 흐르는 가로모드 영어 대화 흐름 트레이너 (120Hz Ruckig+acados)",
-  "start_url": "./index.html",
-  "scope": "./",
+  "description": "마음속 혼잣말과 구동사로 훈련하는 동사 중심 영어 흐름 트레이너",
+  "start_url": "/playenglish/",
+  "scope": "/playenglish/",
   "display": "standalone",
   "orientation": "landscape",
   "background_color": "#faf7f0",
   "theme_color": "#faf7f0",
   "lang": "ko",
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://hoyongna.github.io/playenglish/manifest.webmanifest"
+    }
+  ],
   "categories": ["education", "books"],
   "icons": [
     {
-      "src": "./icon-192.png",
+      "src": "/playenglish/icon-192.png",
       "sizes": "192x192",
       "type": "image/png",
       "purpose": "any"
     },
     {
-      "src": "./icon-512.png",
+      "src": "/playenglish/icon-512.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
     },
     {
-      "src": "./icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "src": "/playenglish/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }
