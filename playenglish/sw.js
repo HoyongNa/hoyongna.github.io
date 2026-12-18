@@ -1,5 +1,5 @@
-// VerbFlow Official PWA Service Worker (v1.7.0 — Offline-First + Instant Asset Cache)
-const CACHE_NAME = 'verbflow-pwa-v1.7.0';
+// PlayEnglish Official PWA Service Worker (v1.8.0 — Offline-First + Instant Asset Cache)
+const CACHE_NAME = 'playenglish-pwa-v1.8.0';
 const CORE_URLS = [
   './',
   './index.html',
@@ -31,7 +31,6 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first for HTML navigation so updates land immediately; cache-first for hashed assets/WASM
   if (req.mode === 'navigate' || url.pathname.endsWith('.html')) {
     event.respondWith(
       fetch(req)

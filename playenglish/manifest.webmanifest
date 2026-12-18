@@ -1,7 +1,7 @@
 {
   "id": "./",
-  "name": "VerbFlow — 동사 중심 영어 흐름 트레이너",
-  "short_name": "VerbFlow",
+  "name": "PlayEnglish — 동사 중심 영어 흐름 트레이너",
+  "short_name": "PlayEnglish",
   "description": "오직 동사와 구동사 스파인만 흐르는 가로모드 영어 대화 흐름 트레이너 (120Hz Ruckig+acados)",
   "start_url": "./index.html",
   "scope": "./",

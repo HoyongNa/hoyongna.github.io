@@ -2,9 +2,9 @@
   <rect width="512" height="512" rx="112" fill="#0f172a"/>
   <rect x="251" y="76" width="10" height="360" rx="5" fill="#475569" opacity="0.65"/>
   <rect x="118" y="102" width="276" height="66" rx="20" fill="#1e293b" stroke="#475569" stroke-width="4"/>
-  <rect x="82" y="204" width="348" height="104" rx="28" fill="#ffffff"/>
-  <rect x="82" y="204" width="22" height="104" rx="10" fill="#ea580c"/>
-  <circle cx="174" cy="256" r="16" fill="#ea580c"/>
-  <text x="282" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="62" font-weight="900" fill="#0f172a" letter-spacing="-2">VERB</text>
+  <rect x="76" y="204" width="360" height="104" rx="28" fill="#ffffff"/>
+  <rect x="76" y="204" width="22" height="104" rx="10" fill="#ea580c"/>
+  <polygon points="148,228 148,284 192,256" fill="#ea580c"/>
+  <text x="292" y="274" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="60" font-weight="900" fill="#0f172a" letter-spacing="-2">PLAY</text>
   <rect x="118" y="344" width="276" height="66" rx="20" fill="#1e293b" stroke="#475569" stroke-width="4"/>
 </svg>
