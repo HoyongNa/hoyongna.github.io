@@ -1,6 +1,14 @@
 {
-  "version": "2.3.0",
+  "version": "3.0.0",
+  "apkVersionCode": 300,
+  "uiHash": "jt36Riod",
+  "uiAssets": [
+    "index.html",
+    "assets/gs_acados_ui-BVxj0p5X.wasm",
+    "assets/index-CCv3VymT.css",
+    "assets/index-jt36Riod.js"
+  ],
   "relayUrl": "https://profits-edition-granted-patches.trycloudflare.com",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v2.3.0-android.apk",
-  "updatedAt": "2026-12-22T16:03:15.761Z"
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v3.0.0-android.apk",
+  "updatedAt": "2026-12-22T16:17:09.562Z"
 }
