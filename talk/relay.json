@@ -1,14 +1,14 @@
 {
-  "version": "3.4.1",
-  "apkVersionCode": 341,
-  "uiHash": "DUXL_vGF",
+  "version": "3.5.0",
+  "apkVersionCode": 350,
+  "uiHash": "Cs_UQDkJ",
   "uiAssets": [
     "index.html",
     "assets/gs_acados_ui-BVxj0p5X.wasm",
-    "assets/index-DCYiL7D2.css",
-    "assets/index-DUXL_vGF.js"
+    "assets/index-CQHysRbE.css",
+    "assets/index-Cs_UQDkJ.js"
   ],
   "relayUrl": "https://dec-hometown-kingdom-ali.trycloudflare.com",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v3.4.1-android.apk",
-  "updatedAt": "2026-12-23T14:17:38.000Z"
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v3.5.0-android.apk",
+  "updatedAt": "2026-12-23T14:29:48.000Z"
 }
