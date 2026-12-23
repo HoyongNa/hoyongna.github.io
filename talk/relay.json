@@ -1,14 +1,14 @@
 {
-  "version": "3.2.6",
-  "apkVersionCode": 323,
-  "uiHash": "Du7u_gAM",
+  "version": "3.3.0",
+  "apkVersionCode": 330,
+  "uiHash": "Cddbaaiq",
   "uiAssets": [
     "index.html",
     "assets/gs_acados_ui-BVxj0p5X.wasm",
     "assets/index-CnCBdON6.css",
-    "assets/index-Du7u_gAM.js"
+    "assets/index-Cddbaaiq.js"
   ],
-  "relayUrl": "https://downloadable-nearest-encountered-plane.trycloudflare.com",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v3.2.3-android.apk",
-  "updatedAt": "2026-12-23T02:42:24.092Z"
+  "relayUrl": "https://dec-hometown-kingdom-ali.trycloudflare.com",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v3.3.0-android.apk",
+  "updatedAt": "2026-12-23T13:16:32.000Z"
 }
