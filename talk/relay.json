@@ -1,27 +1,27 @@
 {
   "service": "GroundTalk",
-  "version": "3.21.0",
-  "apkVersionCode": 425,
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.21.0-android.apk",
-  "apkSha256": "ad7823a21c7994b6ee1f9d5f7f7c90b2c6d5194342d419e07f87419bb729375c",
+  "version": "3.22.0",
+  "apkVersionCode": 426,
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.22.0-android.apk",
+  "apkSha256": "4a5089fad808b28f36df1cf192c88e4aa3c2e0e02bf93e7dcf57ff8ff66f6ab3",
   "relayUrl": "https://dec-hometown-kingdom-ali.trycloudflare.com",
-  "uiHash": "v3.21.0-e6f8c4cbc77b",
+  "uiHash": "v3.22.0-151264ba3db5",
   "uiAssets": [
     "assets/gs_acados_ui-BVxj0p5X.wasm",
-    "assets/index-DkGcS7EB.js",
-    "assets/index-DyPd4Rx9.css",
+    "assets/index-CDFhHZAa.css",
+    "assets/index-CXJBba8V.js",
     "icon.svg",
     "index.html",
     "manifest.webmanifest"
   ],
   "uiAssetHashes": {
     "assets/gs_acados_ui-BVxj0p5X.wasm": "b2f7683ad5cb56037053b6799d8ce409436aa05cc3c1911cfc1362a3a1324a3a",
-    "assets/index-DkGcS7EB.js": "08bfca365b8101c4cd74e0947041ed4ec3ed75e8da48589db2978759bdf9cd7d",
-    "assets/index-DyPd4Rx9.css": "68e753a5294086c23ea5db61905c37f1481b312afbe33ae7ed444426868c6b05",
+    "assets/index-CDFhHZAa.css": "1e6e199ee212af76c4d68351b6b4811602ec7d9d8653bffd3d5e034cb7e897b2",
+    "assets/index-CXJBba8V.js": "797b1f465d154a738123c729331dbcd1c97c0f65368f5b3cc4981814cd0be0ff",
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "e6f8c4cbc77bf7eebaca053a00e4a8ca6f91100dfff29eecacd7007015872109",
+    "index.html": "151264ba3db583e727ee5a0adf77247b69885664024d22928de293b115005701",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
   },
   "otaSigAlg": "SHA256withECDSA-P256",
-  "otaSig": "MEUCIChFgFbCmH19gFqKZRlLPkZfPb0iMk3u8HU8Itse6o3PAiEAyZQpj8TSOSYMMOv0FRe+xdxbhQ50cBj7381+HVcrM54="
+  "otaSig": "MEUCIQC45eN54xvKnIM14xKMM9NoQx/LZiupNoxxAdXEFpt6cgIgRrCip+G5jYKmzsZ71vlcnp62XYu4Ak+sUHBx4n7pmpw="
 }
