@@ -1,14 +1,14 @@
 {
-  "version": "3.17.1",
+  "version": "3.17.2",
   "apkVersionCode": 422,
-  "uiHash": "DlziBhxu",
+  "uiHash": "Df2_7YCW",
   "uiAssets": [
     "index.html",
     "assets/gs_acados_ui-BVxj0p5X.wasm",
-    "assets/index-BXigbA7q.css",
-    "assets/index-DlziBhxu.js"
+    "assets/index-CdKUvGcs.css",
+    "assets/index-Df2_7YCW.js"
   ],
   "relayUrl": "https://dec-hometown-kingdom-ali.trycloudflare.com",
   "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v3.17.0-android.apk",
-  "updatedAt": "2026-12-24T04:16:50.000Z"
+  "updatedAt": "2026-12-24T04:21:35.000Z"
 }
