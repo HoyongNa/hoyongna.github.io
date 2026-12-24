@@ -1,14 +1,14 @@
 {
   "service": "GroundTalk",
-  "version": "3.20.0",
-  "apkVersionCode": 424,
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.20.0-android.apk",
-  "apkSha256": "b66d24a517a811f94749105b898342932472cda5387ce03ca8b69841d5f21046",
+  "version": "3.21.0",
+  "apkVersionCode": 425,
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.21.0-android.apk",
+  "apkSha256": "ad7823a21c7994b6ee1f9d5f7f7c90b2c6d5194342d419e07f87419bb729375c",
   "relayUrl": "https://dec-hometown-kingdom-ali.trycloudflare.com",
-  "uiHash": "v3.20.0-8c369cd78312",
+  "uiHash": "v3.21.0-e6f8c4cbc77b",
   "uiAssets": [
     "assets/gs_acados_ui-BVxj0p5X.wasm",
-    "assets/index-DGB8Xt_w.js",
+    "assets/index-DkGcS7EB.js",
     "assets/index-DyPd4Rx9.css",
     "icon.svg",
     "index.html",
@@ -16,10 +16,12 @@
   ],
   "uiAssetHashes": {
     "assets/gs_acados_ui-BVxj0p5X.wasm": "b2f7683ad5cb56037053b6799d8ce409436aa05cc3c1911cfc1362a3a1324a3a",
-    "assets/index-DGB8Xt_w.js": "22f70e48029ad21d674923b09ef0f094ae7136d0d4f0e3a149a64f864223a7c6",
+    "assets/index-DkGcS7EB.js": "08bfca365b8101c4cd74e0947041ed4ec3ed75e8da48589db2978759bdf9cd7d",
     "assets/index-DyPd4Rx9.css": "68e753a5294086c23ea5db61905c37f1481b312afbe33ae7ed444426868c6b05",
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "8c369cd78312d0c5895c9239c78a110ca55b6bb5843d50102cdb62233af831b5",
+    "index.html": "e6f8c4cbc77bf7eebaca053a00e4a8ca6f91100dfff29eecacd7007015872109",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
-  }
+  },
+  "otaSigAlg": "SHA256withECDSA-P256",
+  "otaSig": "MEUCIChFgFbCmH19gFqKZRlLPkZfPb0iMk3u8HU8Itse6o3PAiEAyZQpj8TSOSYMMOv0FRe+xdxbhQ50cBj7381+HVcrM54="
 }
