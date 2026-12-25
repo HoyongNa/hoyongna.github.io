@@ -1,30 +1,30 @@
 {
   "service": "GroundTalk",
-  "version": "v3.39.0-4bfd4c8024c5",
-  "apkVersionCode": 442,
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.38.0-android.apk",
-  "apkSha256": "7458b96bdd39cbf6a01d382b0173a9dc6369cb2fb6268db3ecdf116ba058daa6",
+  "version": "v3.40.0-b6725cf8e331",
+  "apkVersionCode": 444,
+  "apkVersionName": "3.40.0",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.40.0-android.apk",
+  "apkSha256": "49d295a42a2bf11ab3c45c036a2aae37cff483a7f5ebdef8702c3e8347f79e0a",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
-  "uiHash": "4bfd4c8024c5",
+  "uiHash": "b6725cf8e331",
+  "uiVersion": "v3.40.0-b6725cf8e331",
   "uiAssets": [
     "assets/gs_acados_ui-OK0stsgY.wasm",
-    "assets/index-0eOcO9tt.js",
-    "assets/index-nGCS92tR.css",
+    "assets/index-DGtbdL6j.js",
+    "assets/index-lBRXRhG0.css",
     "icon.svg",
     "index.html",
     "manifest.webmanifest"
   ],
   "uiAssetHashes": {
     "assets/gs_acados_ui-OK0stsgY.wasm": "414b20eee864e04cdb8e5a0bb575bbda5a0e2a8a79f22baa70e23fa1d478391c",
-    "assets/index-0eOcO9tt.js": "a30fa7ca74ec972d188cf2474b60f96bc67b3c406990f080331726f696d0f05d",
-    "assets/index-nGCS92tR.css": "3159fae692c70939051d88a49a5a2856ab8d902fe156b3098e178cacbc07830f",
+    "assets/index-DGtbdL6j.js": "c9aa472a65961bb45422232dca32c1739b45051a6e7f02fd0b4e1edb204edd56",
+    "assets/index-lBRXRhG0.css": "75a6e1ff1edcc10adb504ae8de7712a32a2d1bbce278fc40930d0267cac40276",
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "627df35bc9fbf6ed8c54c544c7b8d0b3105c353bf0eb0a6309b442064c9bf812",
+    "index.html": "30d09c103fcbcc71545935e54f704cd17e2d8989dc14ab60ad173a9b239db7ab",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
   },
   "otaSigAlg": "SHA256withECDSA",
-  "otaSig": "MEQCIE3LiAYxjpf0WZNE2N/Y9nfjbsIQQ/wcbgYT8cYkjg8+AiBFVhj8TTV7/GduxX+PTSOnI1KKqicnA+/CasAJgRCTvA==",
-  "uiVersion": "v3.39.0-4bfd4c8024c5",
-  "apkVersionName": "3.38.0",
-  "otaSignature": "MEQCIE3LiAYxjpf0WZNE2N/Y9nfjbsIQQ/wcbgYT8cYkjg8+AiBFVhj8TTV7/GduxX+PTSOnI1KKqicnA+/CasAJgRCTvA=="
+  "otaSig": "MEYCIQC0Xnc/1z+RKfIJK5p6SC4ETD+rt+nEo0PWuCRuYohe2gIhANR/ps7KZyxADg9hhzLWmr4d4J4EF9oELkWD3x8wKf+Z",
+  "otaSignature": "MEYCIQC0Xnc/1z+RKfIJK5p6SC4ETD+rt+nEo0PWuCRuYohe2gIhANR/ps7KZyxADg9hhzLWmr4d4J4EF9oELkWD3x8wKf+Z"
 }
