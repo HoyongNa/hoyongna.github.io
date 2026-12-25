@@ -1,30 +1,30 @@
 {
   "service": "GroundTalk",
-  "version": "v3.38.0-d8d6a0094e84",
+  "version": "v3.39.0-4bfd4c8024c5",
   "apkVersionCode": 442,
   "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.38.0-android.apk",
   "apkSha256": "7458b96bdd39cbf6a01d382b0173a9dc6369cb2fb6268db3ecdf116ba058daa6",
   "relayUrl": "https://filme-adventures-clarke-genes.trycloudflare.com",
-  "uiHash": "d8d6a0094e84",
+  "uiHash": "4bfd4c8024c5",
   "uiAssets": [
-    "assets/gs_acados_ui-BVxj0p5X.wasm",
-    "assets/index-CDFhHZAa.css",
-    "assets/index-CXJBba8V.js",
+    "assets/gs_acados_ui-OK0stsgY.wasm",
+    "assets/index-0eOcO9tt.js",
+    "assets/index-nGCS92tR.css",
     "icon.svg",
     "index.html",
     "manifest.webmanifest"
   ],
   "uiAssetHashes": {
-    "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "2554e63495606a7fca7c5d0968250639bea607a669d3bbde563f426228bc1740",
-    "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45",
     "assets/gs_acados_ui-OK0stsgY.wasm": "414b20eee864e04cdb8e5a0bb575bbda5a0e2a8a79f22baa70e23fa1d478391c",
-    "assets/index-CXU-Xte1.js": "84db1ee411d179a6ffe5c917c9598431b83b3472395dfd6dc204005972b85830",
-    "assets/index-CbBssgoS.css": "192dfbd4b28dda518a19d3b53c5ac1a552abe1183b8edfbf856c020f2623796e"
+    "assets/index-0eOcO9tt.js": "a30fa7ca74ec972d188cf2474b60f96bc67b3c406990f080331726f696d0f05d",
+    "assets/index-nGCS92tR.css": "3159fae692c70939051d88a49a5a2856ab8d902fe156b3098e178cacbc07830f",
+    "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
+    "index.html": "627df35bc9fbf6ed8c54c544c7b8d0b3105c353bf0eb0a6309b442064c9bf812",
+    "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
   },
   "otaSigAlg": "SHA256withECDSA",
-  "otaSig": "MEUCIHEkOlhcozyPLkw7nE9nlYp0v7KGN87o/EOTkoxdTxUPAiEAhjd7iuypMz7uwJiZIMP1R1PLfGRsg+i2gp+ZfsZXzFE=",
-  "uiVersion": "v3.38.0-d8d6a0094e84",
+  "otaSig": "MEQCIE3LiAYxjpf0WZNE2N/Y9nfjbsIQQ/wcbgYT8cYkjg8+AiBFVhj8TTV7/GduxX+PTSOnI1KKqicnA+/CasAJgRCTvA==",
+  "uiVersion": "v3.39.0-4bfd4c8024c5",
   "apkVersionName": "3.38.0",
-  "otaSignature": "MEQCIHf5X5XlEcavdxU9+KBVnfhYyWlO9HMpntD5BVM5AehYAiBFL4EztWQIlpLch33kYUm8jrW70QbQw+eQrOF3xdnOoA=="
+  "otaSignature": "MEQCIE3LiAYxjpf0WZNE2N/Y9nfjbsIQQ/wcbgYT8cYkjg8+AiBFVhj8TTV7/GduxX+PTSOnI1KKqicnA+/CasAJgRCTvA=="
 }
