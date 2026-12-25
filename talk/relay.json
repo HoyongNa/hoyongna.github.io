@@ -1,11 +1,11 @@
 {
   "service": "GroundTalk",
-  "version": "v3.36.0-c34d8d09e4c5",
-  "apkVersionCode": 440,
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.36.0-android.apk",
-  "apkSha256": "9d904e440e86a8b0dfbf9755c819ff86067e4f708282d3ca7ba21a2746b637da",
+  "version": "v3.37.0-001c00853f47",
+  "apkVersionCode": 441,
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.37.0-android.apk",
+  "apkSha256": "e25d88351f186fd7150396797b33064c7801f68489193fc39e74a5134743e0d5",
   "relayUrl": "https://filme-adventures-clarke-genes.trycloudflare.com",
-  "uiHash": "c34d8d09e4c5",
+  "uiHash": "001c00853f47",
   "uiAssets": [
     "assets/gs_acados_ui-BVxj0p5X.wasm",
     "assets/index-CDFhHZAa.css",
@@ -16,15 +16,15 @@
   ],
   "uiAssetHashes": {
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "6e462e8460dea4761289f6acd79f9d0ea09879af02317a8a64e696c38a8b4259",
+    "index.html": "c1d08d441390a59852e626b2532c4d76bde4d7bad9a607fb6f9bfb14c214e782",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45",
     "assets/gs_acados_ui-OK0stsgY.wasm": "414b20eee864e04cdb8e5a0bb575bbda5a0e2a8a79f22baa70e23fa1d478391c",
-    "assets/index-DI4zMCOi.css": "7f41dab02ffe96771ec8a9d158bd0fbd21879ed3fd9b5306d2c1a66f8c39518e",
-    "assets/index-DcnTLDKE.js": "5dfcdb84469361a13d1758fc9973fe4f3f1d54053868ddea35f6ee197b62d14a"
+    "assets/index-CsWdcq3m.css": "a69345fe9557e05ca598d8fd411cbd48848be76cc04ce0dfb5e493e0cd353eea",
+    "assets/index-tikgsaTC.js": "b5259eecef1f4a198be1d2e6cd814c27c86f1aaf706bd76ac1287a720e3dc3ec"
   },
   "otaSigAlg": "SHA256withECDSA",
   "otaSig": "MEUCIHEkOlhcozyPLkw7nE9nlYp0v7KGN87o/EOTkoxdTxUPAiEAhjd7iuypMz7uwJiZIMP1R1PLfGRsg+i2gp+ZfsZXzFE=",
-  "uiVersion": "v3.36.0-c34d8d09e4c5",
-  "apkVersionName": "3.36.0",
-  "otaSignature": "MEUCIQCP44F7ALDUja5nVinkMlsMdV3bPOCtBdi2cxUL98YGRQIgMCaNInhpsaXUhqAjp1ta6brifGehgiBEPyvCwuZ8/Xo="
+  "uiVersion": "v3.37.0-001c00853f47",
+  "apkVersionName": "3.37.0",
+  "otaSignature": "MEYCIQDOFWikshyOYtgCgutvZNlvyCIzZLf0c95W2zmWTL38egIhAP25UUazYyJwfn0G6vCBoZ15jQA3yWcAOqO8WwtNEmSd"
 }
