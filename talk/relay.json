@@ -1,11 +1,11 @@
 {
   "service": "GroundTalk",
-  "version": "v3.33.0-a8eea2629bde",
-  "apkVersionCode": 437,
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.33.0-android.apk",
-  "apkSha256": "88959840b0a941040131a97b1ec3fda43981ecd343d46dd913ffe2783440c0a7",
+  "version": "v3.34.0-70226ff14ca3",
+  "apkVersionCode": 438,
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v3.34.0-android.apk",
+  "apkSha256": "ca75eb8c8e5dbc2fb0ce0b7ce7b931ea31eb5f91f74505e0227781e23da1d367",
   "relayUrl": "https://dec-hometown-kingdom-ali.trycloudflare.com",
-  "uiHash": "a8eea2629bde",
+  "uiHash": "70226ff14ca3",
   "uiAssets": [
     "assets/gs_acados_ui-BVxj0p5X.wasm",
     "assets/index-CDFhHZAa.css",
@@ -16,15 +16,15 @@
   ],
   "uiAssetHashes": {
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "ba4965d8c3777fee88c77ab25f731ffbf9937eb247dc88ec766351ccacf29143",
+    "index.html": "0034939a9ec6607bd56f4965bc5c2760d95d54b10af784f6d49dbcb477d098b7",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45",
     "assets/gs_acados_ui-OK0stsgY.wasm": "414b20eee864e04cdb8e5a0bb575bbda5a0e2a8a79f22baa70e23fa1d478391c",
-    "assets/index-B2XAcvgh.js": "8884b41c48bdf2a207dcdecb886f9ceae5fb5a95eebca897e7ee5e421a970f62",
-    "assets/index-CA2UHRGi.css": "73fad8f83aad4d289a8f005ce3ed067dfdc1eaeb4e9bb5934522823914147390"
+    "assets/index-BBCURsbP.js": "41f9dbb94a64bb019f9e26d03ebf62d2576ee5e36cdf4215eb658567f3738020",
+    "assets/index-CVt820jC.css": "506860fcbf0ec22eb97022e1fa695853369691dc02b160cadd060605cc7c7d39"
   },
   "otaSigAlg": "SHA256withECDSA",
   "otaSig": "MEUCIHEkOlhcozyPLkw7nE9nlYp0v7KGN87o/EOTkoxdTxUPAiEAhjd7iuypMz7uwJiZIMP1R1PLfGRsg+i2gp+ZfsZXzFE=",
-  "uiVersion": "v3.33.0-a8eea2629bde",
-  "apkVersionName": "3.33.0",
-  "otaSignature": "MEUCIG/jL7ZfFX9nagBfj5K6j1c1kSg4tpE2JDhS/Jsy0TmCAiEAmyt93gst+pyxVGmyNjZraxlTUMOqobSDpzUdailv/h0="
+  "uiVersion": "v3.34.0-70226ff14ca3",
+  "apkVersionName": "3.34.0",
+  "otaSignature": "MEUCIClH29o0LoUGxXRkXbMIfhZIMDGkCAlINB6JNmUvFHWKAiEA1Qknc6W9jBJoFXb7ZBvOGlgd2v+jTS/WLxfgFQ/gn+0="
 }
