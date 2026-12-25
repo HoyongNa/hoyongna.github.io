@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.2.1-c4200ad62ae8",
-  "apkVersionCode": 447,
+  "apkVersionCode": 448,
   "apkVersionName": "4.2.1",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v4.2.0-android.apk",
-  "apkSha256": "8db1bd89b8cf50ffa0da39bcc78d59cad6955eadec21ef1ee282d1d818830310",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v4.2.1-android.apk",
+  "apkSha256": "e9dd5587f4e7872e4a75a3051b836fb8e1a7106914b9f2c8b76ccf3408d9784f",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "c4200ad62ae8",
   "uiVersion": "v4.2.1-c4200ad62ae8",
@@ -25,6 +25,6 @@
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
   },
   "otaSigAlg": "SHA256withECDSA",
-  "otaSig": "MEQCIFeDwwRCQl5wozdzD/EtwmaepCkTlDNAU7kFkx9NXL/XAiASpcHduvRF9xdXNlWmelyqLUh+XG+lKz8N5Cdgw3KYjg==",
-  "otaSignature": "MEQCIFeDwwRCQl5wozdzD/EtwmaepCkTlDNAU7kFkx9NXL/XAiASpcHduvRF9xdXNlWmelyqLUh+XG+lKz8N5Cdgw3KYjg=="
+  "otaSig": "MEQCIHe4wwZrZZ7660nUUdsy9VTs3gGqGCxMytBC2TwdcurTAiAjuWOyVyN5VwNJ5/1+CoydQrMreE4b9ei69TmFczSRAQ==",
+  "otaSignature": "MEQCIHe4wwZrZZ7660nUUdsy9VTs3gGqGCxMytBC2TwdcurTAiAjuWOyVyN5VwNJ5/1+CoydQrMreE4b9ei69TmFczSRAQ=="
 }
