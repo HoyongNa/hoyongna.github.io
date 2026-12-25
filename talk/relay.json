@@ -1,30 +1,32 @@
 {
   "service": "GroundTalk",
-  "version": "v4.2.1-c4200ad62ae8",
-  "apkVersionCode": 448,
-  "apkVersionName": "4.2.1",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v4.2.1-android.apk",
-  "apkSha256": "e9dd5587f4e7872e4a75a3051b836fb8e1a7106914b9f2c8b76ccf3408d9784f",
+  "version": "v4.3.0-40aefc0eed14",
+  "apkVersionCode": 449,
+  "apkVersionName": "4.3.0",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v4.3.0-android.apk",
+  "apkSha256": "97558382c272aad1ece67f16c5cc0f29175e0e24f3d60a4c240ab7e1f09fb4ba",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
-  "uiHash": "c4200ad62ae8",
-  "uiVersion": "v4.2.1-c4200ad62ae8",
+  "uiHash": "40aefc0eed14",
+  "uiVersion": "v4.3.0-40aefc0eed14",
   "uiAssets": [
     "assets/gs_acados_ui-OK0stsgY.wasm",
-    "assets/index-BYvRVRCb.css",
-    "assets/index-DsKeFM6i.js",
+    "assets/index-BlEiE56t.js",
+    "assets/index-co3GBBoI.css",
     "icon.svg",
     "index.html",
+    "install.html",
     "manifest.webmanifest"
   ],
   "uiAssetHashes": {
     "assets/gs_acados_ui-OK0stsgY.wasm": "414b20eee864e04cdb8e5a0bb575bbda5a0e2a8a79f22baa70e23fa1d478391c",
-    "assets/index-BYvRVRCb.css": "f9e412bb2cfb7af09164f771c2ad559963c48c0cacb519889c188f6e62629b17",
-    "assets/index-DsKeFM6i.js": "64a02baf90a885ce0dd334ac1f9b1d815b304bff67c800cc3961c79983d8c251",
+    "assets/index-BlEiE56t.js": "a1a166a23604a8c96bcd8e4ff727ae0b187fe5611b48527bce590f3b07377ef1",
+    "assets/index-co3GBBoI.css": "a883a50a1db0315626decd68d25c209d647c065952aa2067b11c03f3b9a08393",
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "f36fe3db0c3da14bce961499167c7f2716f73b3db215f8ed1b67c1a2197bef83",
+    "index.html": "5e3de248ba7b7362b947726c4e896f1db911c4674676069ba86e60cfe49a7865",
+    "install.html": "12c9f767f1184fb3f2d50eb644257760f8c04d2b21ff8976dad39da3bc8895c5",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
   },
   "otaSigAlg": "SHA256withECDSA",
-  "otaSig": "MEQCIHe4wwZrZZ7660nUUdsy9VTs3gGqGCxMytBC2TwdcurTAiAjuWOyVyN5VwNJ5/1+CoydQrMreE4b9ei69TmFczSRAQ==",
-  "otaSignature": "MEQCIHe4wwZrZZ7660nUUdsy9VTs3gGqGCxMytBC2TwdcurTAiAjuWOyVyN5VwNJ5/1+CoydQrMreE4b9ei69TmFczSRAQ=="
+  "otaSig": "MEUCIQDb9tr4zVIIxRzCa433xGoa8LkhHXXL+E/rqrG9Dga/jwIgX/c8fuDBG41UjZiRv5xBk78alf/jYfkFcUpV6ssDtPs=",
+  "otaSignature": "MEUCIQDb9tr4zVIIxRzCa433xGoa8LkhHXXL+E/rqrG9Dga/jwIgX/c8fuDBG41UjZiRv5xBk78alf/jYfkFcUpV6ssDtPs="
 }
