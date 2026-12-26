@@ -1,17 +1,17 @@
 {
   "service": "GroundTalk",
-  "version": "v4.5.3-8a331ae73be3",
+  "version": "v4.5.4-4ba621da8f91",
   "apkVersionCode": 453,
-  "apkVersionName": "4.5.3",
+  "apkVersionName": "4.5.4",
   "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/latest/download/GroundTalk-v4.5.3-android.apk",
   "apkSha256": "4a7e6e75e5c623d9448752daf908db55015b8dfbdc1e57618c6f6f2b0069c7a9",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
-  "uiHash": "8a331ae73be3",
-  "uiVersion": "v4.5.3-8a331ae73be3",
+  "uiHash": "4ba621da8f91",
+  "uiVersion": "v4.5.4-4ba621da8f91",
   "uiAssets": [
     "assets/gs_acados_ui-OK0stsgY.wasm",
-    "assets/index-CmVvu45q.css",
-    "assets/index-wNea6ZlD.js",
+    "assets/index-BSvW_IWa.js",
+    "assets/index-DPSKuxQJ.css",
     "icon.svg",
     "index.html",
     "install.html",
@@ -19,14 +19,14 @@
   ],
   "uiAssetHashes": {
     "assets/gs_acados_ui-OK0stsgY.wasm": "414b20eee864e04cdb8e5a0bb575bbda5a0e2a8a79f22baa70e23fa1d478391c",
-    "assets/index-CmVvu45q.css": "1bb478d65d1332189a1dd9ecf0d98c145a348c89a0b6335fab6a3d4a98438ce7",
-    "assets/index-wNea6ZlD.js": "7413fe9409d43272b6b02923212e77e5734d2f3ee977294a325e2b2719a39719",
+    "assets/index-BSvW_IWa.js": "7fc7e3e95761d3094f63011c163fc940a3f6260b777ff5ec28871231562c9c27",
+    "assets/index-DPSKuxQJ.css": "9f7a538a5bc0754397d53f81863e6c5f1328c9f3f145fa18342d1ae25feac522",
     "icon.svg": "b01f58e388187081e48da7ea0bb308022dc5e0085ebf031a9aaaeb94050fc981",
-    "index.html": "466fda876a627aa7afa73d23e59278b7a484982ac328cb73363a2b366d9c0340",
+    "index.html": "1ec61beeca8e3fa7fa7c2869adc92026508cc7d6ec638313f886cb894bccd2bc",
     "install.html": "12c9f767f1184fb3f2d50eb644257760f8c04d2b21ff8976dad39da3bc8895c5",
     "manifest.webmanifest": "4ddaf5c00566ce31a0925dc5e4fd43dbfa6872e511efc294012500a91f340f45"
   },
   "otaSigAlg": "SHA256withECDSA",
-  "otaSig": "MEYCIQC+XxRYxmh/Z2ZBgouQdDcL4mFS41aTU7+t9xLFs8fcmQIhANm4XclD/nam/F3j85QWFxN/3jtoJas0TpPiOawlQmyq",
-  "otaSignature": "MEYCIQC+XxRYxmh/Z2ZBgouQdDcL4mFS41aTU7+t9xLFs8fcmQIhANm4XclD/nam/F3j85QWFxN/3jtoJas0TpPiOawlQmyq"
+  "otaSig": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
+  "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ=="
 }
