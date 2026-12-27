@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#ffffff" />
+  <title>GroundTalk · 1회용 비공개 초대</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #f8fafc;
+      color: #0f172a;
+      font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Noto Sans KR', sans-serif;
+      padding: 20px;
+    }
+    .card {
+      width: 100%;
+      max-width: 372px;
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 26px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 12px 36px rgba(15, 23, 42, 0.07);
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 999px; background: #2563eb; }
+    h1 { margin: 0 0 8px; font-size: 21px; letter-spacing: -0.025em; }
+    p { margin: 0 0 20px; font-size: 13.5px; color: #475569; line-height: 1.6; }
+    .btn {
+      display: block;
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 700;
+      font-size: 15px;
+      text-decoration: none;
+      margin-bottom: 10px;
+      border: none;
+      cursor: pointer;
+    }
+    .btn-dark { background: #0f172a; }
+    .btn-soft {
+      background: #f1f5f9;
+      color: #0f172a;
+      font-size: 13.5px;
+      padding: 12px 14px;
+    }
+    .note { margin-top: 14px; font-size: 11.5px; color: #64748b; line-height: 1.55; }
+    .expired { color: #dc2626; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="pill"><span class="dot"></span><span>GroundTalk · 1회용 비공개 초대</span></div>
+    <h1 id="title">비공개 대화에 초대되었습니다</h1>
+    <p id="desc">전화번호·가입 없이 바로 연결됩니다.<br>초대 키는 서버에 전송되지 않고 기기에서만 열립니다.</p>
+    <a id="openBtn" class="btn" href="#">GroundTalk 앱에서 바로 열기</a>
+    <button id="copyBtn" class="btn btn-soft" type="button">초대 링크 복사 (앱에서 붙여넣기)</button>
+    <a id="dlBtn" class="btn btn-dark" href="https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v4.7.1-android.apk" download>앱이 없다면 · 10초 설치 (.apk)</a>
+    <div class="note" id="note">종단간 암호화 · 서버 저장 0B · 24시간 후 자동 만료</div>
+  </div>
+  <script>
+    (function () {
+      var hash = window.location.hash || '';
+      var qs = new URLSearchParams(window.location.search);
+      var gt = hash.indexOf('#gt=') === 0 ? hash.slice(4) : (qs.get('gt') || '');
+      var pair = (qs.get('pair') || qs.get('p') || '').replace(/\D/g, '').slice(0, 6);
+      var commit = (qs.get('k') || qs.get('c') || '').replace(/[^A-Za-z0-9]/g, '').slice(0, 8);
+
+      var titleEl = document.getElementById('title');
+      var descEl = document.getElementById('desc');
+      var openBtn = document.getElementById('openBtn');
+      var copyBtn = document.getElementById('copyBtn');
+      var dlBtn = document.getElementById('dlBtn');
+
+      function b64uDecode(s) {
+        var pad = s.length % 4 === 0 ? '' : '='.repeat(4 - (s.length % 4));
+        var bin = atob(s.replace(/-/g, '+').replace(/_/g, '/') + pad);
+        var bytes = new Uint8Array(bin.length);
+        for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return new TextDecoder().decode(bytes);
+      }
+
+      var deepLink = '';
+      var intentLink = '';
+      if (gt && gt.length >= 16) {
+        try {
+          var info = JSON.parse(b64uDecode(decodeURIComponent(gt)));
+          if (info && info.n) {
+            titleEl.textContent = info.n + '님의 비공개 초대';
+          }
+          if (info && info.exp && Date.now() > info.exp) {
+            descEl.innerHTML = '<span class="expired">24시간이 지나 만료된 초대 링크입니다.</span><br>상대방에게 새 초대 링크를 요청해 주세요.';
+            openBtn.style.display = 'none';
+            copyBtn.style.display = 'none';
+            return;
+          }
+        } catch (e) {}
+        var encGt = encodeURIComponent(gt);
+        deepLink = 'gtalk://invite?gt=' + encGt;
+        intentLink = 'intent://invite?gt=' + encGt + '#Intent;scheme=gtalk;package=ai.groundstudio.talk;end';
+      } else if (pair.length === 6) {
+        var q = 'c=' + encodeURIComponent(pair) + (commit.length === 8 ? '&k=' + encodeURIComponent(commit) : '');
+        deepLink = 'gtalk://pair?' + q;
+        intentLink = 'intent://pair?' + q + '#Intent;scheme=gtalk;package=ai.groundstudio.talk;end';
+      } else {
+        descEl.textContent = '초대 정보가 비어 있습니다. 상대방에게 받은 링크 전체를 열어 주세요.';
+        openBtn.style.display = 'none';
+      }
+
+      var isAndroid = /Android/i.test(navigator.userAgent || '');
+      if (deepLink) {
+        openBtn.href = isAndroid ? intentLink : deepLink;
+        if (isAndroid) {
+          setTimeout(function () { window.location.href = deepLink; }, 180);
+        }
+      }
+
+      copyBtn.addEventListener('click', function () {
+        var full = window.location.href;
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(full).then(function () {
+            copyBtn.textContent = '복사 완료! GroundTalk → 친구 추가 → 초대 링크에 붙여넣기';
+          });
+        } else {
+          prompt('아래 링크를 복사해 GroundTalk에 붙여넣으세요:', full);
+        }
+      });
+
+      fetch('./relay.json?_t=' + Date.now(), { cache: 'no-store' })
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (j) { if (j && j.apkUrl) dlBtn.href = j.apkUrl; })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
