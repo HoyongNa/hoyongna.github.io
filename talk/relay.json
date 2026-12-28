@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 670,
+  "apkVersionCode": 671,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.7.0-android.apk",
-  "apkSha256": "ab43acd3c504a826c67f8322ac8bf2fbe06c07c959a76f0655b135459ec59888",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.7.1-android.apk",
+  "apkSha256": "d9f4474cde1afd09cf71d4b3aa115e4c856b136dc3d50ff6c07fe2ccb069d995",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,6 +31,6 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.7.0",
-  "apkNotes": "v6.7.0 — 0.000px 고정 커튼 GPU 스플릿터 + 무-Resume agy --dangerously-skip-permissions (GT-68)"
+  "apkVersion": "6.7.1",
+  "apkNotes": "v6.7.1 — 고정 커튼 스플릿터 ACTION_DOWN 터치 데드존 수정 (즉시 드래그 반응)"
 }
