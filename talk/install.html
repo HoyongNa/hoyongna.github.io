@@ -53,19 +53,19 @@
     }
     p {
       margin: 0 0 20px;
-      font-size: 13.5px;
+      font-size: 14px;
       color: #475569;
       line-height: 1.6;
     }
     .btn {
       display: block;
       width: 100%;
-      padding: 14px 16px;
+      padding: 15px 16px;
       border-radius: 14px;
       background: #0f172a;
       color: #ffffff;
       font-weight: 700;
-      font-size: 15px;
+      font-size: 16px;
       text-decoration: none;
       margin-bottom: 10px;
     }
@@ -83,20 +83,20 @@
     }
     .note {
       margin-top: 14px;
-      font-size: 11.5px;
+      font-size: 12px;
       color: #64748b;
-      line-height: 1.55;
+      line-height: 1.6;
     }
   </style>
 </head>
 <body>
   <div class="card">
-    <div class="pill"><span class="dot"></span><span id="ver">GroundTalk · NFC 직통 설치</span></div>
-    <h1>GroundTalk 바로 설치</h1>
-    <p id="desc">플레이스토어 없이 최신 서명 설치 파일(.apk)을 바로 내려받고 있습니다.<br>다운로드가 완료되면 알림을 눌러 <b>설치</b>하세요.</p>
-    <a id="dlBtn" class="btn" href="https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v4.3.0-android.apk" download>설치 파일 바로 받기</a>
+    <div class="pill"><span class="dot"></span><span id="ver">GroundTalk v7.0.3 · 바로 설치</span></div>
+    <h1>GroundTalk 설치</h1>
+    <p id="desc">아래 버튼을 누르면 설치 파일(.apk)이 바로 내려받아집니다.<br>완료되면 상단 알림을 눌러 <b>설치</b>를 선택해 주세요.</p>
+    <a id="dlBtn" class="btn" href="https://drive.usercontent.google.com/download?id=1vXFIlYoxDIsl5Ds2ZIEcU6QrNeE6Xrpo&export=download&confirm=t">설치 파일 바로 받기</a>
     <a id="openBtn" class="sub" href="#">이미 설치되어 있다면 · 채팅방 바로 열기</a>
-    <div class="note">설치 후 다시 폰 뒷면을 맞대면 암호화 대화방이 바로 열립니다.<br>서버 저장 0B · 종단간 암호화</div>
+    <div class="note">회원가입 없이 바로 대화 가능<br>서버 저장 0B · 종단간 암호화</div>
   </div>
   <script>
     (function () {
@@ -108,20 +108,9 @@
         openBtn.href = 'gtalk://pair?p=' + encodeURIComponent(p) + (c.length === 8 ? '&c=' + encodeURIComponent(c) : '');
         openBtn.style.display = 'block';
       }
-      var dlBtn = document.getElementById('dlBtn');
-      var verEl = document.getElementById('ver');
-      fetch('./relay.json?_t=' + Date.now(), { cache: 'no-store' })
-        .then(function (r) { return r.ok ? r.json() : null; })
-        .then(function (j) {
-          if (j && j.apkUrl) {
-            dlBtn.href = j.apkUrl;
-            if (j.apkVersionName) verEl.textContent = 'GroundTalk v' + j.apkVersionName + ' · NFC 직통 설치';
-          }
-          setTimeout(function () { window.location.href = dlBtn.href; }, 220);
-        })
-        .catch(function () {
-          setTimeout(function () { window.location.href = dlBtn.href; }, 250);
-        });
+      if (params.get('auto') === '1') {
+        setTimeout(function () { window.location.href = document.getElementById('dlBtn').href; }, 300);
+      }
     })();
   </script>
 </body>
