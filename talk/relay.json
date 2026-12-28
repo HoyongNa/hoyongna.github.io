@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 681,
+  "apkVersionCode": 690,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.8.1-android.apk",
-  "apkSha256": "120908f1a8add53346bd8b08d9dc1d4b326342d09761942050d1b33d7ba72cf1",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.9.0-android.apk",
+  "apkSha256": "c0fd3a3448c195ed56e4ef085335c9142c5069230bdb1c81623f0ad56c43edeb",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,9 +31,9 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.8.1",
-  "apkNotes": "v6.8.1 — 무-키 루프백(:8763) 자동 OTA 푸시 + 듀얼 채널 4중 검증 (GT-69)",
-  "agyApkVersion": "6.8.1",
-  "agyApkVersionCode": 681,
-  "agyApkSha256": "0aca5c7195a049639e3174c49e1e588adf465b9357589eb61bf4cf5c8037f375"
+  "apkVersion": "6.9.0",
+  "apkNotes": "v6.9.0 — 18dp 초슬림 커튼 립 + 실제 에어리 톡 UX + 크롬급 가독성 + 임시톤 제거 (GT-70)",
+  "agyApkVersion": "6.9.0",
+  "agyApkVersionCode": 690,
+  "agyApkSha256": "e0bede0e6a02acd936c77205ebb9d39ab4c0dead25c5d21792288a62085e9bc2"
 }
