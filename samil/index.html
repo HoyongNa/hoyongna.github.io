@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#1E293B" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="삼일주일학교" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" type="image/png" href="./icon-192.png" />
+  <link rel="apple-touch-icon" href="./icon-192.png" />
+  <title>천안삼일교회 주일학교 · 교사 행사준비 AI</title>
+  <script type="module" crossorigin src="./assets/index-DfK_F6PT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-DdhRIpAS.css">
+</head>
+<body class="bg-[#F9FAFB] text-[#111827] antialiased">
+  <div id="root">
+    <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;font-family:-apple-system,BlinkMacSystemFont,sans-serif;font-size:13px;color:#6B7280;">
+      천안삼일교회 주일학교 워크스페이스 연결 중...
+    </div>
+  </div>
+  <script>
+    // Self-healing white-screen guard: if a stale PWA cache references an old JS chunk, purge caches and reload once
+    (function () {
+      function healOnce() {
+        try {
+          if (sessionStorage.getItem('samil_healed_v2')) return;
+          sessionStorage.setItem('samil_healed_v2', '1');
+          if ('caches' in window) {
+            caches.keys().then(function (ks) {
+              return Promise.all(ks.map(function (k) { return caches.delete(k); }));
+            }).finally(function () { location.reload(); });
+          } else {
+            location.reload();
+          }
+        } catch (e) {}
+      }
+      window.addEventListener('error', function (ev) {
+        var t = ev && ev.target;
+        if (t && (t.tagName === 'SCRIPT' || t.tagName === 'LINK')) healOnce();
+      }, true);
+      setTimeout(function () {
+        if (!window.__samilMounted) healOnce();
+      }, 6500);
+    })();
+  </script>
+</body>
+</html>
