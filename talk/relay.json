@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 671,
+  "apkVersionCode": 680,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.7.1-android.apk",
-  "apkSha256": "d9f4474cde1afd09cf71d4b3aa115e4c856b136dc3d50ff6c07fe2ccb069d995",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.8.0-android.apk",
+  "apkSha256": "abd0b9acd2b8ebf7e62761d9c12bafdb9e8baa5743512c905e3718faab44df89",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,6 +31,9 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.7.1",
-  "apkNotes": "v6.7.1 — 고정 커튼 스플릿터 ACTION_DOWN 터치 데드존 수정 (즉시 드래그 반응)"
+  "apkVersion": "6.8.0",
+  "apkNotes": "v6.8.0 — 듀얼 채널(비공개 standalone-agy + 일반) 4중 검증 네이티브 Auto-OTA (GT-69)",
+  "agyApkVersion": "6.8.0",
+  "agyApkVersionCode": 680,
+  "agyApkSha256": "22518307217cb91cabdbb2c973c471376464ee2f35362662f13664203ed10a6d"
 }
