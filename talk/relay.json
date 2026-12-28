@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 660,
+  "apkVersionCode": 670,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.6.0-android.apk",
-  "apkSha256": "e56b296ed41cc6a8f23181079914a6767b457bd8f683ac15c9645cf0ef4d64c9",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.7.0-android.apk",
+  "apkSha256": "ab43acd3c504a826c67f8322ac8bf2fbe06c07c959a76f0655b135459ec59888",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,6 +31,6 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.6.0",
-  "apkNotes": "v6.6.0 — GroundStudio 동일 단독 내장 agy 런타임 + agy login 대화형 OAuth (GT-67)"
+  "apkVersion": "6.7.0",
+  "apkNotes": "v6.7.0 — 0.000px 고정 커튼 GPU 스플릿터 + 무-Resume agy --dangerously-skip-permissions (GT-68)"
 }
