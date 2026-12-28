@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 690,
+  "apkVersionCode": 691,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.9.0-android.apk",
-  "apkSha256": "c0fd3a3448c195ed56e4ef085335c9142c5069230bdb1c81623f0ad56c43edeb",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.9.1-android.apk",
+  "apkSha256": "e959bf15f7bfa445260f241445fbe7919ff07cc087e3279fb4894df3ff545880",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,9 +31,9 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.9.0",
-  "apkNotes": "v6.9.0 — 18dp 초슬림 커튼 립 + 실제 에어리 톡 UX + 크롬급 가독성 + 임시톤 제거 (GT-70)",
-  "agyApkVersion": "6.9.0",
-  "agyApkVersionCode": 690,
-  "agyApkSha256": "e0bede0e6a02acd936c77205ebb9d39ab4c0dead25c5d21792288a62085e9bc2"
+  "apkVersion": "6.9.1",
+  "apkNotes": "v6.9.1 — 70ms 네이티브 터보 사진함 (MediaStore.ACTION_PICK_IMAGES + 0ms ACTION_DOWN + ImageDecoder)",
+  "agyApkVersion": "6.9.1",
+  "agyApkVersionCode": 691,
+  "agyApkSha256": "25b43abfb94989dfae5e9c29c23f53a7dbf7f4c4be5d84c769beadad467bface"
 }
