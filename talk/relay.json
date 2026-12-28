@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 530,
-  "apkVersionName": "5.3.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v5.3.0-android.apk",
-  "apkSha256": "e0b09dd7a39c48dd41d5a17992c7a0d3523130b055f760ff129cae2dd332d16e",
+  "apkVersionCode": 540,
+  "apkVersionName": "5.4.0",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v5.4.0-android.apk",
+  "apkSha256": "5f0d32fadaf39070af1f86a4684db0ae44f348fdd3e03af54e2779926e07ef89",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -29,6 +29,6 @@
   "otaSigAlg": "SHA256withECDSA",
   "otaSig": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
-  "latestApkVersion": "5.3.0",
-  "latestApkVersionCode": 530
+  "latestApkVersion": "5.4.0",
+  "latestApkVersionCode": 540
 }
