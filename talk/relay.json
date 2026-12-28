@@ -3,7 +3,7 @@
   "version": "v4.5.4-4ba621da8f91",
   "apkVersionCode": 692,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.9.6-android.apk",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.9.7-android.apk",
   "apkSha256": "dba6ef9e5f18164f7197d5e24d0c61869eb3cc627856451e744fc9f2d7643455",
   "relayUrl": "https://density-sprint-importance-blackberry.trycloudflare.com",
   "uiHash": "4ba621da8f91",
@@ -33,11 +33,11 @@
   "latestApkVersionCode": 640,
   "apkVersion": "6.9.2",
   "apkNotes": "v6.9.2 — 말풍선 시간 가로 1줄 고정 + PC Self-Hosted 무제한 무료 빌드 전환",
-  "agyApkVersion": "6.9.6",
-  "agyApkVersionCode": 696,
-  "agyApkSha256": "2e9c20b1610adb9cd9ad0adcbfacb5d2928d9713aa15c3873a02e668eb420c86",
-  "latestVersion": "6.9.6",
-  "latestVersionCode": 696,
-  "agyApkAssetName": "GroundTalk-v6.9.6-standalone-agy.apk",
-  "updatedAt": "2026-12-28T12:28:33Z"
+  "agyApkVersion": "6.9.7",
+  "agyApkVersionCode": 697,
+  "agyApkSha256": "df0b5f8fa3b2cfc1b21d7b99228818836b5c089894f88d6fc394134a573e7455",
+  "latestVersion": "6.9.7",
+  "latestVersionCode": 697,
+  "agyApkAssetName": "GroundTalk-v6.9.7-standalone-agy.apk",
+  "updatedAt": "2026-12-28T12:50:11Z"
 }
