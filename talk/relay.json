@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 680,
+  "apkVersionCode": 681,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.8.0-android.apk",
-  "apkSha256": "abd0b9acd2b8ebf7e62761d9c12bafdb9e8baa5743512c905e3718faab44df89",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.8.1-android.apk",
+  "apkSha256": "120908f1a8add53346bd8b08d9dc1d4b326342d09761942050d1b33d7ba72cf1",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,9 +31,9 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.8.0",
-  "apkNotes": "v6.8.0 — 듀얼 채널(비공개 standalone-agy + 일반) 4중 검증 네이티브 Auto-OTA (GT-69)",
-  "agyApkVersion": "6.8.0",
-  "agyApkVersionCode": 680,
-  "agyApkSha256": "22518307217cb91cabdbb2c973c471376464ee2f35362662f13664203ed10a6d"
+  "apkVersion": "6.8.1",
+  "apkNotes": "v6.8.1 — 무-키 루프백(:8763) 자동 OTA 푸시 + 듀얼 채널 4중 검증 (GT-69)",
+  "agyApkVersion": "6.8.1",
+  "agyApkVersionCode": 681,
+  "agyApkSha256": "0aca5c7195a049639e3174c49e1e588adf465b9357589eb61bf4cf5c8037f375"
 }
