@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
   "version": "v4.5.4-4ba621da8f91",
-  "apkVersionCode": 650,
+  "apkVersionCode": 660,
   "apkVersionName": "6.4.0",
-  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.5.0-android.apk",
-  "apkSha256": "2f8517074dce248e7553843f109ed48ebaf43c11d8d7fb41e360217a8bd75258",
+  "apkUrl": "https://github.com/HoyongNa/GroundTalk/releases/download/latest/GroundTalk-v6.6.0-android.apk",
+  "apkSha256": "e56b296ed41cc6a8f23181079914a6767b457bd8f683ac15c9645cf0ef4d64c9",
   "relayUrl": "https://commander-bus-chance-creative.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -31,6 +31,6 @@
   "otaSignature": "MEQCIGncwzrpYrzX24GkH+8YZB2jPOLGrTGQByi2OIj2gftWAiAISBS+Z/UCthl4f3m5U61NpVGcDDoWWfS2rdaXGoBOwQ==",
   "latestApkVersion": "6.4.0",
   "latestApkVersionCode": 640,
-  "apkVersion": "6.5.0",
-  "apkNotes": "v6.5.0 — 내장터미널 명령어 기반 Gemini 직결 + 독립 agy 폴백 + 51/51 함수별 요구사항 정본 (GT-66)"
+  "apkVersion": "6.6.0",
+  "apkNotes": "v6.6.0 — GroundStudio 동일 단독 내장 agy 런타임 + agy login 대화형 OAuth (GT-67)"
 }
