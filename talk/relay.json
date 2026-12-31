@@ -1,10 +1,10 @@
 {
   "service": "GroundTalk",
-  "version": "9.8.0",
+  "version": "9.8.1",
   "apkVersionCode": 850,
   "apkVersionName": "8.5.0",
-  "apkUrl": "https://github.com/HoyongNa/ground_studio_mobile/releases/download/groundtalk-standalone-agy/GroundTalk-v9.8.0-standalone-agy.apk",
-  "apkSha256": "43e608d605799f9d79622227320b2114ad448652446d8b545600729fc31c9d43",
+  "apkUrl": "https://github.com/HoyongNa/ground_studio_mobile/releases/download/groundtalk-standalone-agy/GroundTalk-v9.8.1-standalone-agy.apk",
+  "apkSha256": "e83ee5c73b91ca34a22925a613de2071cf15e93da7709bf343b92c4190a034c1",
   "relayUrl": "https://density-sprint-importance-blackberry.trycloudflare.com",
   "uiHash": "4ba621da8f91",
   "uiVersion": "v4.5.4-4ba621da8f91",
@@ -42,10 +42,10 @@
   "updatedAt": "2026-12-29T09:20:41Z",
   "publicApkUrl": "https://drive.usercontent.google.com/download?id=1KEUbLMR8iwIVyAL26iBONVZo5GgqMHTN&export=download&confirm=t",
   "versionName": "8.9.0",
-  "versionCode": 980,
+  "versionCode": 981,
   "apkName": "GroundTalk-v8.9.0-standalone-agy.apk",
   "sha256": "c201ac2ba984428753a20621a2f42d2605bce7884cccac9ace96acdc77e81661",
   "apkSize": 128199882,
   "apkBytes": 128265306,
-  "notes": "v9.8.0: Eliminate gap above keypad on first IME open — exact compH notepad offset, v.paddingBottom identity, deltaSpacer settle without double-lift."
+  "notes": "v9.8.1: Fix splitter freeze after app resume or bubble/header tap — unconditional UI_OBJ_CURTAIN spatial rect refresh + clean pause/resume gesture & IME state reset."
 }
